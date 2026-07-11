@@ -1,0 +1,11 @@
+{
+  "Location": "canadacentral",
+  "Name": "rg-cst8922-site-dev",
+  "State": "Succeeded",
+  "Tags": {
+    "assignment": "Part3",
+    "environment": "dev",
+    "managed_by": "Terraform",
+    "project": "CST8922"
+  }
+}

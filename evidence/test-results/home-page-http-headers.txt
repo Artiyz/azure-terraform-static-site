@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+Content-Length: 1584
+Content-Type: text/html
+Last-Modified: Sat, 11 Jul 2026 17:28:06 GMT
+Accept-Ranges: bytes
+ETag: "0x8DEDF71C52AFEE5"
+x-ms-request-id: 61214632-e01e-0089-525b-11f711000000
+x-ms-version: 2018-03-28
+Date: Sat, 11 Jul 2026 17:37:15 GMT
+

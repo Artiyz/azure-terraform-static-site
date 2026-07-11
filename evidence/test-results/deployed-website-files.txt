@@ -1,0 +1,7 @@
+Name                   ContentType             Size
+---------------------  ----------------------  ------
+404.html               text/html               418
+images/cloud-icon.svg  image/svg+xml           260
+index.html             text/html               1584
+script.js              application/javascript  436
+styles.css             text/css                1073

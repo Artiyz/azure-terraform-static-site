@@ -1,0 +1,3 @@
+Name                Location       Kind       HTTPSOnly    MinimumTLS    PublicNetworkAccess
+------------------  -------------  ---------  -----------  ------------  ---------------------
+stcst8922devfdcbff  canadacentral  StorageV2  True         TLS1_2        Enabled
