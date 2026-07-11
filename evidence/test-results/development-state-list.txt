@@ -1,0 +1,8 @@
+module.static_site.azurerm_resource_group.site
+module.static_site.azurerm_storage_account.site
+module.static_site.azurerm_storage_account_static_website.site
+module.static_site.azurerm_storage_blob.website_files["404.html"]
+module.static_site.azurerm_storage_blob.website_files["images/cloud-icon.svg"]
+module.static_site.azurerm_storage_blob.website_files["index.html"]
+module.static_site.azurerm_storage_blob.website_files["script.js"]
+module.static_site.azurerm_storage_blob.website_files["styles.css"]

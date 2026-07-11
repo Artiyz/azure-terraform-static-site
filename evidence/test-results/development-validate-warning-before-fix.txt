@@ -1,0 +1,12 @@
+
+Warning: Argument is deprecated
+
+  with module.static_site.azurerm_storage_blob.website_files,
+  on ../../modules/static-site/main.tf line 66, in resource "azurerm_storage_blob" "website_files":
+  66:   storage_container_name = "$web"
+
+`storage_container_name` has been deprecated in favour of `storage_container_id` and will be removed
+in v5.0 of the AzureRM Provider
+Success! The configuration is valid, but there were some validation warnings
+as shown above.
+

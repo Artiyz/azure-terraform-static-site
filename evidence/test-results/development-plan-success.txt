@@ -1,0 +1,237 @@
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+
+Terraform will perform the following actions:
+
+  # module.static_site.azurerm_resource_group.site will be created
+  + resource "azurerm_resource_group" "site" {
+      + id       = (known after apply)
+      + location = "canadacentral"
+      + name     = "rg-cst8922-site-dev"
+      + tags     = {
+          + "assignment"  = "Part3"
+          + "environment" = "dev"
+          + "managed_by"  = "Terraform"
+          + "project"     = "CST8922"
+        }
+    }
+
+  # module.static_site.azurerm_storage_account.site will be created
+  + resource "azurerm_storage_account" "site" {
+      + access_tier                        = (known after apply)
+      + account_kind                       = "StorageV2"
+      + account_replication_type           = "LRS"
+      + account_tier                       = "Standard"
+      + allow_nested_items_to_be_public    = true
+      + cross_tenant_replication_enabled   = false
+      + default_to_oauth_authentication    = false
+      + dns_endpoint_type                  = "Standard"
+      + https_traffic_only_enabled         = true
+      + id                                 = (known after apply)
+      + infrastructure_encryption_enabled  = false
+      + is_hns_enabled                     = false
+      + large_file_share_enabled           = (known after apply)
+      + local_user_enabled                 = true
+      + location                           = "canadacentral"
+      + min_tls_version                    = "TLS1_2"
+      + name                               = "stcst8922devfdcbff"
+      + nfsv3_enabled                      = false
+      + primary_access_key                 = (sensitive value)
+      + primary_blob_connection_string     = (sensitive value)
+      + primary_blob_endpoint              = (known after apply)
+      + primary_blob_host                  = (known after apply)
+      + primary_blob_internet_endpoint     = (known after apply)
+      + primary_blob_internet_host         = (known after apply)
+      + primary_blob_microsoft_endpoint    = (known after apply)
+      + primary_blob_microsoft_host        = (known after apply)
+      + primary_connection_string          = (sensitive value)
+      + primary_dfs_endpoint               = (known after apply)
+      + primary_dfs_host                   = (known after apply)
+      + primary_dfs_internet_endpoint      = (known after apply)
+      + primary_dfs_internet_host          = (known after apply)
+      + primary_dfs_microsoft_endpoint     = (known after apply)
+      + primary_dfs_microsoft_host         = (known after apply)
+      + primary_file_endpoint              = (known after apply)
+      + primary_file_host                  = (known after apply)
+      + primary_file_internet_endpoint     = (known after apply)
+      + primary_file_internet_host         = (known after apply)
+      + primary_file_microsoft_endpoint    = (known after apply)
+      + primary_file_microsoft_host        = (known after apply)
+      + primary_location                   = (known after apply)
+      + primary_queue_endpoint             = (known after apply)
+      + primary_queue_host                 = (known after apply)
+      + primary_queue_microsoft_endpoint   = (known after apply)
+      + primary_queue_microsoft_host       = (known after apply)
+      + primary_table_endpoint             = (known after apply)
+      + primary_table_host                 = (known after apply)
+      + primary_table_microsoft_endpoint   = (known after apply)
+      + primary_table_microsoft_host       = (known after apply)
+      + primary_web_endpoint               = (known after apply)
+      + primary_web_host                   = (known after apply)
+      + primary_web_internet_endpoint      = (known after apply)
+      + primary_web_internet_host          = (known after apply)
+      + primary_web_microsoft_endpoint     = (known after apply)
+      + primary_web_microsoft_host         = (known after apply)
+      + public_network_access_enabled      = true
+      + queue_encryption_key_type          = "Service"
+      + resource_group_name                = "rg-cst8922-site-dev"
+      + secondary_access_key               = (sensitive value)
+      + secondary_blob_connection_string   = (sensitive value)
+      + secondary_blob_endpoint            = (known after apply)
+      + secondary_blob_host                = (known after apply)
+      + secondary_blob_internet_endpoint   = (known after apply)
+      + secondary_blob_internet_host       = (known after apply)
+      + secondary_blob_microsoft_endpoint  = (known after apply)
+      + secondary_blob_microsoft_host      = (known after apply)
+      + secondary_connection_string        = (sensitive value)
+      + secondary_dfs_endpoint             = (known after apply)
+      + secondary_dfs_host                 = (known after apply)
+      + secondary_dfs_internet_endpoint    = (known after apply)
+      + secondary_dfs_internet_host        = (known after apply)
+      + secondary_dfs_microsoft_endpoint   = (known after apply)
+      + secondary_dfs_microsoft_host       = (known after apply)
+      + secondary_file_endpoint            = (known after apply)
+      + secondary_file_host                = (known after apply)
+      + secondary_file_internet_endpoint   = (known after apply)
+      + secondary_file_internet_host       = (known after apply)
+      + secondary_file_microsoft_endpoint  = (known after apply)
+      + secondary_file_microsoft_host      = (known after apply)
+      + secondary_location                 = (known after apply)
+      + secondary_queue_endpoint           = (known after apply)
+      + secondary_queue_host               = (known after apply)
+      + secondary_queue_microsoft_endpoint = (known after apply)
+      + secondary_queue_microsoft_host     = (known after apply)
+      + secondary_table_endpoint           = (known after apply)
+      + secondary_table_host               = (known after apply)
+      + secondary_table_microsoft_endpoint = (known after apply)
+      + secondary_table_microsoft_host     = (known after apply)
+      + secondary_web_endpoint             = (known after apply)
+      + secondary_web_host                 = (known after apply)
+      + secondary_web_internet_endpoint    = (known after apply)
+      + secondary_web_internet_host        = (known after apply)
+      + secondary_web_microsoft_endpoint   = (known after apply)
+      + secondary_web_microsoft_host       = (known after apply)
+      + sftp_enabled                       = false
+      + shared_access_key_enabled          = true
+      + table_encryption_key_type          = "Service"
+      + tags                               = {
+          + "assignment"  = "Part3"
+          + "environment" = "dev"
+          + "managed_by"  = "Terraform"
+          + "project"     = "CST8922"
+        }
+
+      + blob_properties (known after apply)
+
+      + network_rules (known after apply)
+
+      + queue_properties (known after apply)
+
+      + routing (known after apply)
+
+      + share_properties (known after apply)
+
+      + static_website (known after apply)
+    }
+
+  # module.static_site.azurerm_storage_account_static_website.site will be created
+  + resource "azurerm_storage_account_static_website" "site" {
+      + error_404_document = "404.html"
+      + id                 = (known after apply)
+      + index_document     = "index.html"
+      + storage_account_id = (known after apply)
+    }
+
+  # module.static_site.azurerm_storage_blob.website_files["404.html"] will be created
+  + resource "azurerm_storage_blob" "website_files" {
+      + access_tier            = (known after apply)
+      + content_type           = "text/html"
+      + id                     = (known after apply)
+      + metadata               = (known after apply)
+      + name                   = "404.html"
+      + parallelism            = 8
+      + size                   = 0
+      + source                 = "./../../website/404.html"
+      + storage_account_name   = (known after apply)
+      + storage_container_id   = (known after apply)
+      + storage_container_name = (known after apply)
+      + type                   = "Block"
+      + url                    = (known after apply)
+    }
+
+  # module.static_site.azurerm_storage_blob.website_files["images/cloud-icon.svg"] will be created
+  + resource "azurerm_storage_blob" "website_files" {
+      + access_tier            = (known after apply)
+      + content_type           = "image/svg+xml"
+      + id                     = (known after apply)
+      + metadata               = (known after apply)
+      + name                   = "images/cloud-icon.svg"
+      + parallelism            = 8
+      + size                   = 0
+      + source                 = "./../../website/images/cloud-icon.svg"
+      + storage_account_name   = (known after apply)
+      + storage_container_id   = (known after apply)
+      + storage_container_name = (known after apply)
+      + type                   = "Block"
+      + url                    = (known after apply)
+    }
+
+  # module.static_site.azurerm_storage_blob.website_files["index.html"] will be created
+  + resource "azurerm_storage_blob" "website_files" {
+      + access_tier            = (known after apply)
+      + content_type           = "text/html"
+      + id                     = (known after apply)
+      + metadata               = (known after apply)
+      + name                   = "index.html"
+      + parallelism            = 8
+      + size                   = 0
+      + source                 = "./../../website/index.html"
+      + storage_account_name   = (known after apply)
+      + storage_container_id   = (known after apply)
+      + storage_container_name = (known after apply)
+      + type                   = "Block"
+      + url                    = (known after apply)
+    }
+
+  # module.static_site.azurerm_storage_blob.website_files["script.js"] will be created
+  + resource "azurerm_storage_blob" "website_files" {
+      + access_tier            = (known after apply)
+      + content_type           = "application/javascript"
+      + id                     = (known after apply)
+      + metadata               = (known after apply)
+      + name                   = "script.js"
+      + parallelism            = 8
+      + size                   = 0
+      + source                 = "./../../website/script.js"
+      + storage_account_name   = (known after apply)
+      + storage_container_id   = (known after apply)
+      + storage_container_name = (known after apply)
+      + type                   = "Block"
+      + url                    = (known after apply)
+    }
+
+  # module.static_site.azurerm_storage_blob.website_files["styles.css"] will be created
+  + resource "azurerm_storage_blob" "website_files" {
+      + access_tier            = (known after apply)
+      + content_type           = "text/css"
+      + id                     = (known after apply)
+      + metadata               = (known after apply)
+      + name                   = "styles.css"
+      + parallelism            = 8
+      + size                   = 0
+      + source                 = "./../../website/styles.css"
+      + storage_account_name   = (known after apply)
+      + storage_container_id   = (known after apply)
+      + storage_container_name = (known after apply)
+      + type                   = "Block"
+      + url                    = (known after apply)
+    }
+
+Plan: 8 to add, 0 to change, 0 to destroy.
+
+Changes to Outputs:
+  + development_resource_group  = "rg-cst8922-site-dev"
+  + development_storage_account = "stcst8922devfdcbff"
+  + development_website_url     = (known after apply)

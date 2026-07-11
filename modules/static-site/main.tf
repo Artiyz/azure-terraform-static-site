@@ -61,12 +61,11 @@ resource "azurerm_storage_account_static_website" "site" {
 resource "azurerm_storage_blob" "website_files" {
   for_each = local.website_files
 
-  name                   = each.key
-  storage_account_name   = azurerm_storage_account.site.name
-  storage_container_name = "$web"
-  type                   = "Block"
-  source                 = each.value.source
-  content_type           = each.value.content_type
+  name                 = each.key
+  storage_container_id = "${azurerm_storage_account.site.id}/blobServices/default/containers/$web"
+  type                 = "Block"
+  source               = each.value.source
+  content_type         = each.value.content_type
 
   depends_on = [
     azurerm_storage_account_static_website.site

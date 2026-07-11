@@ -1,0 +1,3 @@
+development_resource_group = "rg-cst8922-site-dev"
+development_storage_account = "stcst8922devfdcbff"
+development_website_url = "https://stcst8922devfdcbff.z9.web.core.windows.net/"
