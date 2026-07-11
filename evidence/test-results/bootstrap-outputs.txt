@@ -1,0 +1,3 @@
+state_container_name = "tfstate"
+state_resource_group_name = "rg-cst8922-tfstate"
+state_storage_account_name = "stcst8922tf94960f"
