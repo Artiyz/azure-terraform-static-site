@@ -1,0 +1,78 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #17233d;
+  background: #f4f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.hero {
+  padding: 3rem 1rem;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg, #005a9e, #0078d4);
+}
+
+.cloud-icon {
+  width: 80px;
+  height: 80px;
+}
+
+.environment {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid white;
+  border-radius: 999px;
+}
+
+main {
+  width: min(900px, 92%);
+  margin: 2rem auto;
+}
+
+section {
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 8%);
+}
+
+button,
+a {
+  display: inline-block;
+  padding: 0.75rem 1rem;
+  color: white;
+  background: #0067b8;
+  border: 0;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button:hover,
+a:hover {
+  background: #004f8c;
+}
+
+button:focus,
+a:focus {
+  outline: 3px solid #ffbf47;
+  outline-offset: 3px;
+}
+
+footer {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.error-page {
+  margin-top: 8rem;
+  text-align: center;
+}
