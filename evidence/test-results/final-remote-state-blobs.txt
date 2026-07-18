@@ -1,0 +1,4 @@
+Name                           Size
+-----------------------------  ------
+development.terraform.tfstate  22044
+production.terraform.tfstate   22103

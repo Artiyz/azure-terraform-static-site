@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+Content-Length: 1577
+Content-Type: text/html
+Last-Modified: Sat, 18 Jul 2026 17:25:06 GMT
+Accept-Ranges: bytes
+ETag: "0x8DEE4F182B69031"
+Server: Windows-Azure-Web/1.0 Microsoft-HTTPAPI/2.0
+x-ms-request-id: 87788e4b-d01e-0017-53db-1663ba000000
+x-ms-version: 2018-03-28
+Date: Sat, 18 Jul 2026 17:35:22 GMT
+

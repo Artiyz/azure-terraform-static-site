@@ -1,0 +1,15 @@
+Acquiring state lock. This may take a few moments...
+[0m[1mmodule.static_site.azurerm_resource_group.site: Refreshing state... [id=/subscriptions/7f42dad0-81d0-44db-a4d6-15b518182b4e/resourceGroups/rg-cst8922-site-prod][0m
+[0m[1mmodule.static_site.azurerm_storage_account.site: Refreshing state... [id=/subscriptions/7f42dad0-81d0-44db-a4d6-15b518182b4e/resourceGroups/rg-cst8922-site-prod/providers/Microsoft.Storage/storageAccounts/stcst8922prod71240c][0m
+[0m[1mmodule.static_site.azurerm_storage_account_static_website.site: Refreshing state... [id=/subscriptions/7f42dad0-81d0-44db-a4d6-15b518182b4e/resourceGroups/rg-cst8922-site-prod/providers/Microsoft.Storage/storageAccounts/stcst8922prod71240c][0m
+[0m[1mmodule.static_site.azurerm_storage_blob.website_files["index.html"]: Refreshing state... [id=https://stcst8922prod71240c.blob.core.windows.net/$web/index.html][0m
+[0m[1mmodule.static_site.azurerm_storage_blob.website_files["404.html"]: Refreshing state... [id=https://stcst8922prod71240c.blob.core.windows.net/$web/404.html][0m
+[0m[1mmodule.static_site.azurerm_storage_blob.website_files["styles.css"]: Refreshing state... [id=https://stcst8922prod71240c.blob.core.windows.net/$web/styles.css][0m
+[0m[1mmodule.static_site.azurerm_storage_blob.website_files["images/cloud-icon.svg"]: Refreshing state... [id=https://stcst8922prod71240c.blob.core.windows.net/$web/images/cloud-icon.svg][0m
+[0m[1mmodule.static_site.azurerm_storage_blob.website_files["script.js"]: Refreshing state... [id=https://stcst8922prod71240c.blob.core.windows.net/$web/script.js][0m
+
+[0m[1m[32mNo changes.[0m[1m Your infrastructure matches the configuration.[0m
+
+[0mTerraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.
+Releasing state lock. This may take a few moments...

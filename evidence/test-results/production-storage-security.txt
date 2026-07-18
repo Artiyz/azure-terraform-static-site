@@ -1,0 +1,3 @@
+Name                 Location       Kind       HTTPSOnly    MinimumTLS    PublicNetworkAccess    AllowBlobPublicAccess
+-------------------  -------------  ---------  -----------  ------------  ---------------------  -----------------------
+stcst8922prod71240c  canadacentral  StorageV2  True         TLS1_2        Enabled                False
